@@ -28,16 +28,7 @@ Each client maintains a **mirrored local directory** while excluding file types 
 ├── client.c          # Client-side implementation
 ├── server.c          # Server-side implementation
 ├── ignore.txt        # Sample ignore list file (.mp4,.exe,.zip)
-├── C1/               # Sample client sync directory
-│   ├── ping.c
-│   └── testing/
-├── S1/               # Sample server sync directory
-│   ├── assignment1/ex3/output.txt
-│   ├── ping.c
-│   ├── pingpong.c
-│   ├── test/hello.c
-│   ├── test.exe
-│   └── testing/
+
 ```
 
 ---
